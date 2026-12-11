@@ -1,8 +1,8 @@
 class Tg < Formula
   desc "Command-line client for Tangled, the git forge built on atproto"
   homepage "https://github.com/alyraffauf/tg"
-  url "https://github.com/alyraffauf/tg/archive/refs/tags/v0.10.0.tar.gz"
-  sha256 "1d8aae68ecb0b29834f5cb265448f139ed736a1c2469b0d2cc0b162d3df9155b"
+  url "https://github.com/alyraffauf/tg/archive/refs/tags/v0.11.0.tar.gz"
+  sha256 "dd27b863553a437a4c0e50ef7c4ab0f2996c0b52dfb4d753aa483ee3c0b9870d"
   license "GPL-3.0-or-later"
 
   depends_on "go" => :build
